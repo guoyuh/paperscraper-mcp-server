@@ -1,0 +1,1 @@
+# config package for paperscraper MCP server

@@ -1,0 +1,1 @@
+# tools package for paperscraper MCP server
